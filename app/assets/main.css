@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-playfair: "Playfair Display", serif; /* Add this */
+  /* --font-LibreBodoni: 'Libre Bodoni'serif; Add this */
+  --font-nunito: "Nunito Sans", sans-serif; /* Add this */
+  --font-yrsa: "Yrsa", serif; /* Add this */
+  --font-CormorantGaramond:"Cormorant Garamond", serif; /* Add this */
+
+}
